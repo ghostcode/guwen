@@ -6,6 +6,7 @@ import { mulanShi } from './texts/mulan-shi'
 import { luoShengFu } from './texts/luoshen-fu'
 import { dingFengBo } from './texts/ding-feng-bo'
 import { quanXue } from './texts/quan-xue'
+import { yanTieLun } from './texts/yan-tie-lun'
 import { shiJiHuoZhi } from './texts/shiji-huozhi'
 import { chuShiBiao } from './texts/chushi-biao'
 import { lanTingJiXu } from './texts/lantingxu'
@@ -26,6 +27,7 @@ import { zengGuangXianWen } from './texts/zeng-guang-xian-wen'
 
 /** 全站篇目，新增篇目置前，余按时代先后排列 */
 export const articles: Article[] = [
+  yanTieLun,
   shiJiHuoZhi,
   daoDeJing1,
   daoDeJing8,
